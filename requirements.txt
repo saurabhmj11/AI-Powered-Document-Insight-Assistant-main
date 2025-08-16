@@ -1,0 +1,13 @@
+streamlit==1.25.0
+langchain==0.1.100
+openai==0.28.1 # Updated to a version compatible with newer Langchain features
+pandas==2.1.2
+numpy==1.26.0
+PyPDF2==3.1.0
+pdfplumber==0.10.2
+jsonschema==4.19.0
+python-docx==0.8.11
+xlrd==2.0.1
+matplotlib==3.8.0
+langsmith==0.2.4
+fpdf==2.7.2 # Added fpdf as it was used in the code
